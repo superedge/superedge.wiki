@@ -1,3 +1,3 @@
-# What's New in SuperEdge
+# What's New
 
 2020-12-19 SuperEdge project was launched with v0.1.0 released!
